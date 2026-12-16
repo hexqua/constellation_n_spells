@@ -2,6 +2,7 @@ package jp.aquafactory.constellationandspells.registry;
 
 import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
+import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusCurrentSpell;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHornSpell;
 import jp.aquafactory.constellationandspells.spell.horoscope.HoroscopeSpell;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustSpell;
@@ -21,6 +22,7 @@ public final class SpellRegistry {
     public static final DeferredHolder<AbstractSpell, StargazingSpell> STARGAZING = SPELLS.register("stargazing", StargazingSpell::new);
     public static final DeferredHolder<AbstractSpell, CapricornusHornSpell> CAPRICORNUS_HORN = SPELLS.register("capricornus_horn", CapricornusHornSpell::new);
     public static final DeferredHolder<AbstractSpell, VirgoHealSpell> VIRGO_HEAL = SPELLS.register("virgo_heal", VirgoHealSpell::new);
+    public static final DeferredHolder<AbstractSpell, AquariusCurrentSpell> AQUARIUS_CURRENT = SPELLS.register("aquarius_current", AquariusCurrentSpell::new);
 
     private SpellRegistry() {}
 }
