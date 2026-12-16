@@ -12,6 +12,7 @@ import jp.aquafactory.constellationandspells.magic.ZodiacSchool;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.Level;
 
@@ -54,7 +55,7 @@ public final class AquariusCurrentSpell extends AbstractSpell {
         return Math.min(32, 16 + getSpellPower(level, caster) / 20.0f);
     }
 
-    private float getSwiftSpeed(int level){
+    static float getSwiftSpeed(int level){
         return Math.min(200, 100 + 40 + (level - 1) * 20);
     }
 
@@ -79,7 +80,10 @@ public final class AquariusCurrentSpell extends AbstractSpell {
 
     @Override
     public void onCast(Level level, int spellLevel, LivingEntity caster, CastSource source, MagicData magicData) {
-        // todo:実装.
+        if (level instanceof ServerLevel server) {
+            AquariusCurrentField.place(server, caster, getRiverSizeWidth(spellLevel, caster),
+                    getRiverSizeLength(spellLevel, caster), getDurationTick(), spellLevel);
+        }
         super.onCast(level, spellLevel, caster, source, magicData);
     }
 }

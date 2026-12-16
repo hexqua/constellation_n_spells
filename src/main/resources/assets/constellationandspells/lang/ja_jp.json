@@ -74,7 +74,7 @@
   "ui.constellationandspells.side_length": "一辺の長さ：%s",
   "ui.constellationandspells.no_ground": "星図を展開できる地面がない！",
   "ui.constellationandspells.river_size": "水路の大きさ：%1$s × %2$s",
-  "ui.constellationandspells.swift_rate": "%s%% 移動速度上昇",
+  "ui.constellationandspells.swift_rate": "移動速度：%s%%",
 
   "effect.constellationandspells.virgo_heal_mobility": "乙女座の足取り",
   "effect.constellationandspells.virgo_heal_mobility.description": "ヴィルゴヒールの詠唱による移動速度低下を打ち消す。既に移動速度が通常より高い場合は特に効果を発揮しない。",

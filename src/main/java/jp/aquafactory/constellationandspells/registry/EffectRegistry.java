@@ -1,6 +1,7 @@
 package jp.aquafactory.constellationandspells.registry;
 
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
+import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusBlessing;
 import jp.aquafactory.constellationandspells.spell.virgoheal.VirgoHealMobility;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.effect.MobEffect;
@@ -12,6 +13,8 @@ public final class EffectRegistry {
             DeferredRegister.create(Registries.MOB_EFFECT, ConstellationnSpells.MODID);
     public static final DeferredHolder<MobEffect, VirgoHealMobility> VIRGO_HEAL_MOBILITY =
             EFFECTS.register("virgo_heal_mobility", VirgoHealMobility::new);
+    public static final DeferredHolder<MobEffect, AquariusBlessing> AQUARIUS_BLESSING =
+            EFFECTS.register("aquarius_blessing", AquariusBlessing::new);
 
     private EffectRegistry() {}
 }

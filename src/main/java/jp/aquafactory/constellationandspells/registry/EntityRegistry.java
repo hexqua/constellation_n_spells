@@ -1,6 +1,7 @@
 package jp.aquafactory.constellationandspells.registry;
 
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
+import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusCurrentField;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHorn;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustProjectile;
 import jp.aquafactory.constellationandspells.spell.stargazing.StargazingField;
@@ -26,6 +27,11 @@ public final class EntityRegistry {
             () -> EntityType.Builder.of(CapricornusHorn::new, MobCategory.MISC)
                     .sized(0.75f, 0.75f).clientTrackingRange(8).updateInterval(1).noSave().fireImmune()
                     .build(ConstellationnSpells.MODID + ":capricornus_horn"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<AquariusCurrentField>> AQUARIUS_CURRENT = ENTITIES.register("aquarius_current",
+            () -> EntityType.Builder.of(AquariusCurrentField::new, MobCategory.MISC)
+                    .sized(0.1f, 0.1f).clientTrackingRange(8).noSave().fireImmune()
+                    .build(ConstellationnSpells.MODID + ":aquarius_current"));
 
     private EntityRegistry() {}
 }
