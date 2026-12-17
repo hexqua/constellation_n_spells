@@ -69,14 +69,16 @@
   "spell.constellationandspells.capricornus_horn.guide": "Summons a horn imbued with the power of Capricornus. The horn sounds instantly, unleashing a shockwave that damages nearby mobs and hurls them into the air. The shockwave passes through obstacles at reduced strength.",
   "spell.constellationandspells.virgo_heal.guide": "Continuously pours Virgo's magic into the surrounding area to bring healing. Like Healing Circle, it gradually restores health. Its healing magic also purifies, destroying unholy creatures. You can move at normal speed while channeling.",
   "spell.constellationandspells.aquarius_current.guide": "Pours the magic of Aquarius ahead, creating a stream of starlight. The stream lets you and your allies move faster and step up higher blocks.",
-  "spell.constellationandspells.aries_breaker.guide": "(todo:翻訳)牡羊座の魔力を身に宿して入力方向（未入力の時は前方）に突進する。突進中はダメージを受けず、モブに当たった時点で突進は終了する。突進は強力なノックバックを発生させ、そのノックバックで壁に衝突させると追加でダメージを与える。",
+  "spell.constellationandspells.aries_breaker.guide": "Channel the power of Aries and charge in the direction of your movement input, or forward if there is no input. You take no damage during the charge, which ends when you hit a mob. The charge delivers powerful knockback and deals additional damage if it sends the target into a wall.",
 
   "ui.constellationandspells.revover_mana": "%s mana recovery",
   "ui.constellationandspells.projectile_count": "%s projectiles",
   "ui.constellationandspells.side_length": "Side length: %s",
-  "ui.constellationandspells.no_ground": "No ground available for the star chart!",
   "ui.constellationandspells.river_size": "Waterway Size: %1$s × %2$s",
   "ui.constellationandspells.swift_rate": "Movement Speed: %s%%",
+
+  "ui.constellationandspells.no_ground": "No ground available for the star chart!",
+  "ui.constellationandspells.during_dash": "Cannot cast while dashing!",
 
   "effect.constellationandspells.virgo_heal_mobility": "Virgo Mobility",
   "effect.constellationandspells.virgo_heal_mobility.description": "Offsets the movement speed penalty from channeling Virgo Heal. Has no additional effect if your movement speed is already above normal.",
@@ -89,7 +91,7 @@
   "death.attack.constellationandspells.stargazing": "%1$s was reduced to constellation",
   "death.attack.constellationandspells.capricornus_horn": "%1$s was shattered by a shockwave",
   "death.attack.constellationandspells.virgo_heal": "%1$s crumbled under purifying magic",
-  "death.attack.constellationandspells.aries_breaker": "(todo:翻訳)%1$sは衝撃でバラバラになった",
+  "death.attack.constellationandspells.aries_breaker": "%1$s was torn apart by the impact",
 
   "subtitle.constellationandspells.sound.zodiac_cast": "Stars twinkle",
   "subtitle.constellationandspells.sound.stellar_launch": "Stardust launches",

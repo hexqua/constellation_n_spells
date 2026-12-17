@@ -17,6 +17,8 @@ import jp.aquafactory.constellationandspells.registry.EffectRegistry;
 import jp.aquafactory.constellationandspells.registry.SoundRegistry;
 import jp.aquafactory.constellationandspells.registry.SpellRegistry;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHornShakePayload;
+import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerInputPayload;
+import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerMotionPayload;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustImpactPayload;
 import jp.aquafactory.constellationandspells.spell.virgoheal.VirgoHealPulsePayload;
 import net.neoforged.bus.api.IEventBus;
@@ -46,6 +48,8 @@ public class ConstellationnSpells {
         RecipeSerializerRegistry.RECIPE_SERIALIZERS.register(modEventBus);
         RecipeSerializerRegistry.RECIPE_TYPES.register(modEventBus);
         modEventBus.addListener(StardustImpactPayload::register);
+        modEventBus.addListener(AriesBreakerInputPayload::register);
+        modEventBus.addListener(AriesBreakerMotionPayload::register);
         modEventBus.addListener(CapricornusHornShakePayload::register);
         modEventBus.addListener(VirgoHealPulsePayload::register);
         modEventBus.addListener(AttributeRegistry::modifyEntityAttributes);
