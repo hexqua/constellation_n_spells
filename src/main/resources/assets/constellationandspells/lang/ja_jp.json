@@ -61,6 +61,7 @@
   "spell.constellationandspells.capricornus_horn": "カプリコルヌスホーン",
   "spell.constellationandspells.virgo_heal": "ヴィルゴヒール",
   "spell.constellationandspells.aquarius_current": "アクアリウスカレント",
+  "spell.constellationandspells.aries_breaker": "アリエスブレイカー",
 
   "spell.constellationandspells.stardust.guide": "複数の小さな星屑を放つ。星座術におけるマジックミサイルのような基礎の魔法。飛ばす星屑は散らばるため遠距離攻撃には向かないが、対象の無敵時間を無視することができる。",
   "spell.constellationandspells.horoscope.guide": "星の魔力を練り、自身のマナとして還元する。詠唱中の練っている間は集中を必要とし、練り終わるまでは自身のマナとして還元されることはない。",
@@ -68,6 +69,7 @@
   "spell.constellationandspells.capricornus_horn.guide": "山羊座の魔力を帯びた角笛を呼び出す。角笛は魔力によって即座に吹かれ周囲へ衝撃波を発生させ、範囲内のモブを強く打ち上げて攻撃する。衝撃波は障害物で減衰するが無効化そのものはされない。",
   "spell.constellationandspells.virgo_heal.guide": "乙女座の魔力を周囲に零し続けて癒しを齎す。癒しはヒーリングサークルのように徐々に体力を回復させる。癒しの魔力は同時に浄化となり、不浄な存在を破壊する。詠唱による移動速度低下の影響を受けない。",
   "spell.constellationandspells.aquarius_current.guide": "水瓶座の魔力を素早く前方に零して星明かりの水路を生成する。水路に乗っている間、移動速度が上昇し段差をある程度無視できるようになる。水路は術者及びその味方にのみ効果を及ぼす。",
+  "spell.constellationandspells.aries_breaker.guide": "牡羊座の魔力を身に宿して入力方向（未入力の時は前方）に突進する。突進中はダメージを受けず、モブに当たった時点で突進は終了する。突進は強力なノックバックを発生させ、そのノックバックで壁に衝突させると追加でダメージを与える。",
 
   "ui.constellationandspells.revover_mana": "%sマナ回復",
   "ui.constellationandspells.projectile_count": "弾数：%s",
@@ -87,6 +89,7 @@
   "death.attack.constellationandspells.stargazing": "%1$sを構成していたものは星座と化した",
   "death.attack.constellationandspells.capricornus_horn": "%1$sは衝撃波によって砕け散った",
   "death.attack.constellationandspells.virgo_heal": "%1$sは浄化の魔力で崩れ去った",
+  "death.attack.constellationandspells.aries_breaker": "%1$sは衝撃でバラバラになった",
 
   "subtitle.constellationandspells.sound.zodiac_cast": "星が瞬く",
   "subtitle.constellationandspells.sound.stellar_launch": "星が飛翔する",
