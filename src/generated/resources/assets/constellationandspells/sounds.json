@@ -51,6 +51,12 @@
     ],
     "subtitle": "subtitle.constellationandspells.sound.stellar_launch"
   },
+  "taurus_shell_deflect": {
+    "sounds": [
+      "constellationandspells:taurus_shell_deflect"
+    ],
+    "subtitle": "subtitle.constellationandspells.sound.taurus_shell_deflect"
+  },
   "virgo_pulse": {
     "sounds": [
       "constellationandspells:virgo_pulse"

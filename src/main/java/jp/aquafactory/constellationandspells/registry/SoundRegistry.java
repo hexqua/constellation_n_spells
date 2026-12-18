@@ -20,6 +20,7 @@ public final class SoundRegistry {
     public static final DeferredHolder<SoundEvent, SoundEvent> VIRGO_PULSE = register("virgo_pulse");
     public static final DeferredHolder<SoundEvent, SoundEvent> CAPRICORNUS_BLOWN = register("capricornus_blown");
     public static final DeferredHolder<SoundEvent, SoundEvent> CAPRICORNUS_SHOCK = register("capricornus_shock");
+    public static final DeferredHolder<SoundEvent, SoundEvent> TAURUS_SHELL_DEFLECT = register("taurus_shell_deflect");
 
     private SoundRegistry() {}
 

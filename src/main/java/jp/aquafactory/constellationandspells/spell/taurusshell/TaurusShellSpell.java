@@ -2,7 +2,11 @@ package jp.aquafactory.constellationandspells.spell.taurusshell;
 
 import io.redspace.ironsspellbooks.api.config.DefaultConfig;
 import io.redspace.ironsspellbooks.api.magic.MagicData;
-import io.redspace.ironsspellbooks.api.spells.*;
+import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
+import io.redspace.ironsspellbooks.api.spells.CastSource;
+import io.redspace.ironsspellbooks.api.spells.CastType;
+import io.redspace.ironsspellbooks.api.spells.SpellAnimations;
+import io.redspace.ironsspellbooks.api.spells.SpellRarity;
 import io.redspace.ironsspellbooks.api.util.AnimationHolder;
 import io.redspace.ironsspellbooks.api.util.Utils;
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
@@ -44,11 +48,11 @@ public final class TaurusShellSpell extends AbstractSpell {
         );
     }
 
-    private int getHealth(int level, LivingEntity caster){
-        return Math.round(getSpellPower(level, caster));
+    private int getHealth(int level, LivingEntity caster) {
+        return Math.max(1, Math.round(getSpellPower(level, caster)));
     }
 
-    private int getDurationTick(){
+    private int getDurationTick() {
         return 20 * 60 * 2;
     }
 
@@ -74,8 +78,7 @@ public final class TaurusShellSpell extends AbstractSpell {
 
     @Override
     public Optional<SoundEvent> getCastFinishSound() {
-        // todo:専用に効果音を作る.
-        return Optional.of(SoundRegistry.STAR_MANA.get());
+        return Optional.empty();
     }
 
     @Override
@@ -90,7 +93,9 @@ public final class TaurusShellSpell extends AbstractSpell {
 
     @Override
     public void onCast(Level level, int spellLevel, LivingEntity caster, CastSource source, MagicData magicData) {
-        // todo:実装
+        if (!level.isClientSide) {
+            TaurusShellEffect.applyShell(caster, getHealth(spellLevel, caster), getDurationTick());
+        }
         super.onCast(level, spellLevel, caster, source, magicData);
     }
 }

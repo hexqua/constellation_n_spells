@@ -2,6 +2,7 @@ package jp.aquafactory.constellationandspells.registry;
 
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
 import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusBlessing;
+import jp.aquafactory.constellationandspells.spell.taurusshell.TaurusShellEffect;
 import jp.aquafactory.constellationandspells.spell.virgoheal.VirgoHealMobility;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.effect.MobEffect;
@@ -15,6 +16,8 @@ public final class EffectRegistry {
             EFFECTS.register("virgo_heal_mobility", VirgoHealMobility::new);
     public static final DeferredHolder<MobEffect, AquariusBlessing> AQUARIUS_BLESSING =
             EFFECTS.register("aquarius_blessing", AquariusBlessing::new);
+    public static final DeferredHolder<MobEffect, TaurusShellEffect> TAURUS_SHELL =
+            EFFECTS.register("taurus_shell", TaurusShellEffect::new);
 
     private EffectRegistry() {}
 }

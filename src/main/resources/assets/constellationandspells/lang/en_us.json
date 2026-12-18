@@ -71,7 +71,7 @@
   "spell.constellationandspells.virgo_heal.guide": "Continuously pours Virgo's magic into the surrounding area to bring healing. Like Healing Circle, it gradually restores health. Its healing magic also purifies, destroying unholy creatures. You can move at normal speed while channeling.",
   "spell.constellationandspells.aquarius_current.guide": "Pours the magic of Aquarius ahead, creating a stream of starlight. The stream lets you and your allies move faster and step up higher blocks.",
   "spell.constellationandspells.aries_breaker.guide": "Channel the power of Aries and charge in the direction of your movement input, or forward if there is no input. You take no damage during the charge, which ends when you hit a mob. The charge delivers powerful knockback and deals additional damage if it sends the target into a wall.",
-  "spell.constellationandspells.taurus_shell.guide": "(todo:翻訳)牡牛座の魔力を周囲に凝固させ身を守るシールドとして展開する。シールドは独自に体力を持ち、あらゆる攻撃から術者を保護する。シールドの体力を超える攻撃を受けた場合、その攻撃から保護した後に消滅する。",
+  "spell.constellationandspells.taurus_shell.guide": "Form a shield around yourself with the power of Taurus. The shield has its own health and protects you from all attacks. If a hit exceeds its remaining health, the shield blocks the hit and then disappears.",
 
   "ui.constellationandspells.revover_mana": "%s mana recovery",
   "ui.constellationandspells.projectile_count": "%s projectiles",
@@ -87,7 +87,7 @@
   "effect.constellationandspells.aquarius_blessing": "Aquarius Blessing",
   "effect.constellationandspells.aquarius_blessing.description": "Increases movement speed and lets you step up higher blocks.",
   "effect.constellationandspells.taurus_shell": "Taurus's Shell",
-  "effect.constellationandspells.taurus_shell.description": "(todo:翻訳)ダメージを一定量無効化する。",
+  "effect.constellationandspells.taurus_shell.description": "Negates a limited amount of damage.",
 
   "death.attack.zodiac_spell": "%1$s was reduced to stardust",
   "death.attack.zodiac_spell.player": "%1$s was reduced to stardust by %2$s",
