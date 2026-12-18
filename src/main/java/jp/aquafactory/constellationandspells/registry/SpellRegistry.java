@@ -8,6 +8,7 @@ import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHo
 import jp.aquafactory.constellationandspells.spell.horoscope.HoroscopeSpell;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustSpell;
 import jp.aquafactory.constellationandspells.spell.stargazing.StargazingSpell;
+import jp.aquafactory.constellationandspells.spell.taurusshell.TaurusShellSpell;
 import jp.aquafactory.constellationandspells.spell.virgoheal.VirgoHealSpell;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -25,6 +26,7 @@ public final class SpellRegistry {
     public static final DeferredHolder<AbstractSpell, VirgoHealSpell> VIRGO_HEAL = SPELLS.register("virgo_heal", VirgoHealSpell::new);
     public static final DeferredHolder<AbstractSpell, AquariusCurrentSpell> AQUARIUS_CURRENT = SPELLS.register("aquarius_current", AquariusCurrentSpell::new);
     public static final DeferredHolder<AbstractSpell, AriesBreakerSpell> ARIES_BREAKER = SPELLS.register("aries_breaker", AriesBreakerSpell::new);
+    public static final DeferredHolder<AbstractSpell, TaurusShellSpell> TAURUS_SHELL = SPELLS.register("taurus_shell", TaurusShellSpell::new);
 
     private SpellRegistry() {}
 }

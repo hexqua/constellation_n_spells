@@ -62,6 +62,7 @@
   "spell.constellationandspells.virgo_heal": "ヴィルゴヒール",
   "spell.constellationandspells.aquarius_current": "アクアリウスカレント",
   "spell.constellationandspells.aries_breaker": "アリエスブレイカー",
+  "spell.constellationandspells.taurus_shell": "タウルスシェル",
 
   "spell.constellationandspells.stardust.guide": "複数の小さな星屑を放つ。星座術におけるマジックミサイルのような基礎の魔法。飛ばす星屑は散らばるため遠距離攻撃には向かないが、対象の無敵時間を無視することができる。",
   "spell.constellationandspells.horoscope.guide": "星の魔力を練り、自身のマナとして還元する。詠唱中の練っている間は集中を必要とし、練り終わるまでは自身のマナとして還元されることはない。",
@@ -70,6 +71,7 @@
   "spell.constellationandspells.virgo_heal.guide": "乙女座の魔力を周囲に零し続けて癒しを齎す。癒しはヒーリングサークルのように徐々に体力を回復させる。癒しの魔力は同時に浄化となり、不浄な存在を破壊する。詠唱による移動速度低下の影響を受けない。",
   "spell.constellationandspells.aquarius_current.guide": "水瓶座の魔力を素早く前方に零して星明かりの水路を生成する。水路に乗っている間、移動速度が上昇し段差をある程度無視できるようになる。水路は術者及びその味方にのみ効果を及ぼす。",
   "spell.constellationandspells.aries_breaker.guide": "牡羊座の魔力を身に宿して入力方向（未入力の時は前方）に突進する。突進中はダメージを受けず、モブに当たった時点で突進は終了する。突進は強力なノックバックを発生させ、そのノックバックで壁に衝突させると追加でダメージを与える。",
+  "spell.constellationandspells.taurus_shell.guide": "牡牛座の魔力を周囲に凝固させ身を守るシールドとして展開する。シールドは独自に体力を持ち、あらゆる攻撃から術者を保護する。シールドの体力を超える攻撃を受けた場合、その攻撃から保護した後に消滅する。",
 
   "ui.constellationandspells.revover_mana": "%sマナ回復",
   "ui.constellationandspells.projectile_count": "弾数：%s",
@@ -84,6 +86,8 @@
   "effect.constellationandspells.virgo_heal_mobility.description": "ヴィルゴヒールの詠唱による移動速度低下を打ち消す。既に移動速度が通常より高い場合は特に効果を発揮しない。",
   "effect.constellationandspells.aquarius_blessing": "水瓶座の加護",
   "effect.constellationandspells.aquarius_blessing.description": "移動速度が上昇し、ブロックの段差をある程度無視できる。",
+  "effect.constellationandspells.taurus_shell": "牡牛座の殻",
+  "effect.constellationandspells.taurus_shell.description": "ダメージを一定量無効化する。",
 
   "death.attack.zodiac_spell": "%1$sの存在は星屑と化した",
   "death.attack.zodiac_spell.player": "%1$sは%2$sによって星屑と化した",
@@ -102,5 +106,6 @@
   "subtitle.constellationandspells.sound.starcondense_break": "星の結晶が崩れる",
   "subtitle.constellationandspells.sound.virgo_start": "星座が瞬く",
   "subtitle.constellationandspells.sound.virgo_pulse": "魔力が零れる",
-  "subtitle.constellationandspells.sound.capricornus_blown": "角笛が鳴り響く"
+  "subtitle.constellationandspells.sound.capricornus_blown": "角笛が鳴り響く",
+  "subtitle.constellationandspells.sound.taurus_shell_deflect": "魔力の殻で弾く"
 }
