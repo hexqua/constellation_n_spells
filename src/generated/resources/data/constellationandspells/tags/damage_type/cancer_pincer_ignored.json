@@ -1,0 +1,20 @@
+{
+  "values": [
+    "minecraft:in_fire",
+    "minecraft:on_fire",
+    "minecraft:lava",
+    "minecraft:hot_floor",
+    "minecraft:campfire",
+    "minecraft:fall",
+    "minecraft:fly_into_wall",
+    "minecraft:drown",
+    "minecraft:in_wall",
+    "minecraft:cramming",
+    "minecraft:starve",
+    "minecraft:freeze",
+    "minecraft:cactus",
+    "minecraft:sweet_berry_bush",
+    "minecraft:wither",
+    "minecraft:stalagmite"
+  ]
+}

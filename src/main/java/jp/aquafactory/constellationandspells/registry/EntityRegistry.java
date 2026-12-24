@@ -2,6 +2,7 @@ package jp.aquafactory.constellationandspells.registry;
 
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
 import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusCurrentField;
+import jp.aquafactory.constellationandspells.spell.cancerpincer.CancerPincerClaw;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHorn;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustProjectile;
 import jp.aquafactory.constellationandspells.spell.stargazing.StargazingField;
@@ -32,6 +33,12 @@ public final class EntityRegistry {
             () -> EntityType.Builder.of(AquariusCurrentField::new, MobCategory.MISC)
                     .sized(0.1f, 0.1f).clientTrackingRange(8).noSave().fireImmune()
                     .build(ConstellationnSpells.MODID + ":aquarius_current"));
+
+
+    public static final DeferredHolder<EntityType<?>, EntityType<CancerPincerClaw>> CANCER_PINCER = ENTITIES.register("cancer_pincer",
+            () -> EntityType.Builder.of(CancerPincerClaw::new, MobCategory.MISC)
+                    .sized(0.1f, 0.1f).clientTrackingRange(8).updateInterval(1).noSave().fireImmune()
+                    .build(ConstellationnSpells.MODID + ":cancer_pincer"));
 
     private EntityRegistry() {}
 }

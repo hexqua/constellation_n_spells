@@ -1,6 +1,7 @@
 package jp.aquafactory.constellationandspells.mixin;
 
 import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerRuntime;
+import jp.aquafactory.constellationandspells.spell.cancerpincer.CancerPincerRuntime;
 import net.minecraft.network.protocol.game.ServerboundAcceptTeleportationPacket;
 import net.minecraft.network.protocol.game.ServerboundMovePlayerPacket;
 import net.minecraft.server.level.ServerPlayer;
@@ -24,7 +25,7 @@ abstract class AriesBreakerServerMovementMixin {
             target = "Lnet/minecraft/network/protocol/PacketUtils;ensureRunningOnSameThread(Lnet/minecraft/network/protocol/Packet;Lnet/minecraft/network/PacketListener;Lnet/minecraft/server/level/ServerLevel;)V",
             shift = At.Shift.AFTER))
     private ServerboundMovePlayerPacket constellationandspells$acceptOnlyRotationDuringDash(ServerboundMovePlayerPacket packet) {
-        if (!AriesBreakerRuntime.isDashing(player)) return packet;
+        if (!AriesBreakerRuntime.isDashing(player) && !CancerPincerRuntime.frozen(player)) return packet;
         // 不正な座標や回転のパケットは置き換えず、バニラの検証に渡す。
         if (Double.isNaN(packet.getX(0)) || Double.isNaN(packet.getY(0)) || Double.isNaN(packet.getZ(0))
                 || !Float.isFinite(packet.getYRot(0)) || !Float.isFinite(packet.getXRot(0))) return packet;

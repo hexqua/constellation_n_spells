@@ -1,6 +1,7 @@
 package jp.aquafactory.constellationandspells.spell.taurusshell;
 
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
+import jp.aquafactory.constellationandspells.spell.cancerpincer.CancerPincerDefense;
 import jp.aquafactory.constellationandspells.registry.EffectRegistry;
 import jp.aquafactory.constellationandspells.registry.SoundRegistry;
 import net.minecraft.server.level.ServerLevel;
@@ -24,11 +25,14 @@ public final class TaurusShellDefense {
         var entity = event.getEntity();
         var source = event.getSource();
         if (!(entity.level() instanceof ServerLevel level) || !entity.isAlive()
-                || !entity.hasEffect(EffectRegistry.TAURUS_SHELL) || !(event.getAmount() > 0)
+                || !(event.getAmount() > 0)
                 || (source.is(DamageTypeTags.BYPASSES_INVULNERABILITY) && !source.is(DamageTypes.FELL_OUT_OF_WORLD))) {
             return;
         }
 
+        // 同じ優先度の購読順に依存せず、能動的なパリィを先に判定する。
+        CancerPincerDefense.protect(event);
+        if (event.isCanceled() || !entity.hasEffect(EffectRegistry.TAURUS_SHELL)) return;
         var state = entity.getExistingDataOrNull(TaurusShellState.TYPE);
         if (state == null) {
             return;

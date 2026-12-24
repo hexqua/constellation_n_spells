@@ -2,7 +2,7 @@
   "required": true,
   "package": "jp.aquafactory.constellationandspells.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["SchoolTypeAccessor", "AriesBreakerServerMovementMixin"],
+  "mixins": ["SchoolTypeAccessor", "AriesBreakerServerMovementMixin", "CancerPincerTravelMixin"],
   "client": ["AriesBreakerClientCastMixin", "AriesBreakerClientTravelMixin"],
   "injectors": {
     "defaultRequire": 1

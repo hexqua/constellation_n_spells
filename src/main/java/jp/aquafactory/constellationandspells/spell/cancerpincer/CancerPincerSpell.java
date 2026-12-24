@@ -90,7 +90,22 @@ public final class CancerPincerSpell extends AbstractSpell {
 
     @Override
     public void onCast(Level level, int spellLevel, LivingEntity caster, CastSource source, MagicData magicData) {
-        // todo:実装.
+        if (!level.isClientSide) {
+            CancerPincerRuntime.guard(caster, getBaseDamage(spellLevel, caster), getReflectDamageRate(spellLevel, caster));
+        }
         super.onCast(level, spellLevel, caster, source, magicData);
+    }
+
+    @Override
+    public void onServerPreCast(Level level, int spellLevel, LivingEntity caster, MagicData magicData) {
+        super.onServerPreCast(level, spellLevel, caster, magicData);
+        CancerPincerRuntime.begin(caster);
+    }
+
+    @Override
+    public void onServerCastComplete(Level level, int spellLevel, LivingEntity caster, MagicData magicData, boolean cancelled) {
+        // ISB のモブは中断時も cancelled=false を渡すため、未発動の詠唱だけを復元する。
+        CancerPincerRuntime.interrupt(caster);
+        super.onServerCastComplete(level, spellLevel, caster, magicData, cancelled);
     }
 }

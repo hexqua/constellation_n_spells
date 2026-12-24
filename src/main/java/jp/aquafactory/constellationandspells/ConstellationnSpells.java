@@ -19,6 +19,7 @@ import jp.aquafactory.constellationandspells.registry.SpellRegistry;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHornShakePayload;
 import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerInputPayload;
 import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerMotionPayload;
+import jp.aquafactory.constellationandspells.spell.cancerpincer.CancerPincerMotionPayload;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustImpactPayload;
 import jp.aquafactory.constellationandspells.spell.taurusshell.TaurusShellState;
 import jp.aquafactory.constellationandspells.spell.virgoheal.VirgoHealPulsePayload;
@@ -52,6 +53,7 @@ public class ConstellationnSpells {
         modEventBus.addListener(StardustImpactPayload::register);
         modEventBus.addListener(AriesBreakerInputPayload::register);
         modEventBus.addListener(AriesBreakerMotionPayload::register);
+        modEventBus.addListener(CancerPincerMotionPayload::register);
         modEventBus.addListener(CapricornusHornShakePayload::register);
         modEventBus.addListener(VirgoHealPulsePayload::register);
         modEventBus.addListener(AttributeRegistry::modifyEntityAttributes);
