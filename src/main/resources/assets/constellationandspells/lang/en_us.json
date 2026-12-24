@@ -54,6 +54,7 @@
   "entity.constellationandspells.stargazing_field": "Magical Star Chart",
   "entity.constellationandspells.capricornus_horn": "Horn of Capricornus",
   "entity.constellationandspells.aquarius_current": "Aquarius Waterway",
+  "entity.constellationandspells.cancer_pincer": "Pincer of Cancer",
 
   "spell.constellationandspells.stardust": "Stardust",
   "spell.constellationandspells.horoscope": "Horoscope",
@@ -63,6 +64,7 @@
   "spell.constellationandspells.aquarius_current": "Aquarius Current",
   "spell.constellationandspells.aries_breaker": "Aries Breaker",
   "spell.constellationandspells.taurus_shell": "Taurus Shell",
+  "spell.constellationandspells.cancer_pincer": "Cancer Pincer",
 
   "spell.constellationandspells.stardust.guide": "Launches five small stars in a spread. A fundamental Zodiac spell, akin to Magic Missile. Its spread makes it less effective at long range, but each star bypasses the target's damage immunity period.",
   "spell.constellationandspells.horoscope.guide": "Channels the magic of the stars and converts it into mana. Requires concentration while casting, and restores mana only when the spell is complete.",
@@ -72,12 +74,14 @@
   "spell.constellationandspells.aquarius_current.guide": "Pours the magic of Aquarius ahead, creating a stream of starlight. The stream lets you and your allies move faster and step up higher blocks.",
   "spell.constellationandspells.aries_breaker.guide": "Channel the power of Aries and charge in the direction of your movement input, or forward if there is no input. You take no damage during the charge, which ends when you hit a mob. The charge delivers powerful knockback and deals additional damage if it sends the target into a wall.",
   "spell.constellationandspells.taurus_shell.guide": "Form a shield around yourself with the power of Taurus. The shield has its own health and protects you from all attacks. If a hit exceeds its remaining health, the shield blocks the hit and then disappears.",
+  "spell.constellationandspells.cancer_pincer.guide": "(todo:翻訳)蟹座の魔力を練り、瞬間的に前方からの攻撃を阻むシールドを展開する。詠唱を必要とするため即時性に欠けるがほぼ全ての攻撃を無効化でき、その攻撃を行ってきたモブ、もしくは召喚者に直接反撃の鋏で挟撃を加える。詠唱中及び詠唱後のシールド展開中は一切動く事ができない。",
 
   "ui.constellationandspells.revover_mana": "%s mana recovery",
   "ui.constellationandspells.projectile_count": "%s projectiles",
   "ui.constellationandspells.side_length": "Side length: %s",
   "ui.constellationandspells.river_size": "Waterway Size: %1$s × %2$s",
   "ui.constellationandspells.swift_rate": "Movement Speed: %s%%",
+  "ui.constellationandspells.reflect_damage": "%s%% Reflection Damage",
 
   "ui.constellationandspells.no_ground": "No ground available for the star chart!",
   "ui.constellationandspells.during_dash": "Cannot cast while dashing!",
@@ -96,6 +100,7 @@
   "death.attack.constellationandspells.capricornus_horn": "%1$s was shattered by a shockwave",
   "death.attack.constellationandspells.virgo_heal": "%1$s crumbled under purifying magic",
   "death.attack.constellationandspells.aries_breaker": "%1$s was torn apart by the impact",
+  "death.attack.constellationandspells.cancer_pincer": "(todo:翻訳)%1$sはみじん切りにされた",
 
   "subtitle.constellationandspells.sound.zodiac_cast": "Stars twinkle",
   "subtitle.constellationandspells.sound.stellar_launch": "Stardust launches",

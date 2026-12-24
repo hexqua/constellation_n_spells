@@ -54,6 +54,7 @@
   "entity.constellationandspells.stargazing_field": "魔法の星図",
   "entity.constellationandspells.capricornus_horn": "山羊座の角笛",
   "entity.constellationandspells.aquarius_current": "水瓶の水路",
+  "entity.constellationandspells.cancer_pincer": "蟹座の鋏",
 
   "spell.constellationandspells.stardust": "スターダスト",
   "spell.constellationandspells.horoscope": "星占い",
@@ -63,6 +64,7 @@
   "spell.constellationandspells.aquarius_current": "アクアリウスカレント",
   "spell.constellationandspells.aries_breaker": "アリエスブレイカー",
   "spell.constellationandspells.taurus_shell": "タウルスシェル",
+  "spell.constellationandspells.cancer_pincer": "キャンサーピンサー",
 
   "spell.constellationandspells.stardust.guide": "複数の小さな星屑を放つ。星座術におけるマジックミサイルのような基礎の魔法。飛ばす星屑は散らばるため遠距離攻撃には向かないが、対象の無敵時間を無視することができる。",
   "spell.constellationandspells.horoscope.guide": "星の魔力を練り、自身のマナとして還元する。詠唱中の練っている間は集中を必要とし、練り終わるまでは自身のマナとして還元されることはない。",
@@ -72,12 +74,14 @@
   "spell.constellationandspells.aquarius_current.guide": "水瓶座の魔力を素早く前方に零して星明かりの水路を生成する。水路に乗っている間、移動速度が上昇し段差をある程度無視できるようになる。水路は術者及びその味方にのみ効果を及ぼす。",
   "spell.constellationandspells.aries_breaker.guide": "牡羊座の魔力を身に宿して入力方向（未入力の時は前方）に突進する。突進中はダメージを受けず、モブに当たった時点で突進は終了する。突進は強力なノックバックを発生させ、そのノックバックで壁に衝突させると追加でダメージを与える。",
   "spell.constellationandspells.taurus_shell.guide": "牡牛座の魔力を周囲に凝固させ身を守るシールドとして展開する。シールドは独自に体力を持ち、あらゆる攻撃から術者を保護する。シールドの体力を超える攻撃を受けた場合、その攻撃から保護した後に消滅する。",
+  "spell.constellationandspells.cancer_pincer.guide": "蟹座の魔力を練り、瞬間的に前方からの攻撃を阻むシールドを展開する。詠唱を必要とするため即時性に欠けるがほぼ全ての攻撃を無効化でき、その攻撃を行ってきたモブ、もしくは召喚者に直接反撃の鋏で挟撃を加える。詠唱中及び詠唱後のシールド展開中は一切動く事ができない。",
 
   "ui.constellationandspells.revover_mana": "%sマナ回復",
   "ui.constellationandspells.projectile_count": "弾数：%s",
   "ui.constellationandspells.side_length": "一辺の長さ：%s",
   "ui.constellationandspells.river_size": "水路の大きさ：%1$s × %2$s",
   "ui.constellationandspells.swift_rate": "移動速度：%s%%",
+  "ui.constellationandspells.reflect_damage": "反射ダメージ倍率：%s%%",
 
   "ui.constellationandspells.no_ground": "星図を展開できる地面がない！",
   "ui.constellationandspells.during_dash": "突進中は詠唱できない！",
@@ -96,6 +100,7 @@
   "death.attack.constellationandspells.capricornus_horn": "%1$sは衝撃波によって砕け散った",
   "death.attack.constellationandspells.virgo_heal": "%1$sは浄化の魔力で崩れ去った",
   "death.attack.constellationandspells.aries_breaker": "%1$sは衝撃でバラバラになった",
+  "death.attack.constellationandspells.cancer_pincer": "%1$sはみじん切りにされた",
 
   "subtitle.constellationandspells.sound.zodiac_cast": "星が瞬く",
   "subtitle.constellationandspells.sound.stellar_launch": "星が飛翔する",

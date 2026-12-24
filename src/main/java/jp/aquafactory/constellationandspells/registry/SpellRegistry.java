@@ -4,6 +4,7 @@ import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
 import jp.aquafactory.constellationandspells.ConstellationnSpells;
 import jp.aquafactory.constellationandspells.spell.aquariuscurrent.AquariusCurrentSpell;
 import jp.aquafactory.constellationandspells.spell.ariesbreaker.AriesBreakerSpell;
+import jp.aquafactory.constellationandspells.spell.cancerpincer.CancerPincerSpell;
 import jp.aquafactory.constellationandspells.spell.capricornushorn.CapricornusHornSpell;
 import jp.aquafactory.constellationandspells.spell.horoscope.HoroscopeSpell;
 import jp.aquafactory.constellationandspells.spell.stardust.StardustSpell;
@@ -27,6 +28,7 @@ public final class SpellRegistry {
     public static final DeferredHolder<AbstractSpell, AquariusCurrentSpell> AQUARIUS_CURRENT = SPELLS.register("aquarius_current", AquariusCurrentSpell::new);
     public static final DeferredHolder<AbstractSpell, AriesBreakerSpell> ARIES_BREAKER = SPELLS.register("aries_breaker", AriesBreakerSpell::new);
     public static final DeferredHolder<AbstractSpell, TaurusShellSpell> TAURUS_SHELL = SPELLS.register("taurus_shell", TaurusShellSpell::new);
+    public static final DeferredHolder<AbstractSpell, CancerPincerSpell> CANCER_PINCER = SPELLS.register("cancer_pincer", CancerPincerSpell::new);
 
     private SpellRegistry() {}
 }
